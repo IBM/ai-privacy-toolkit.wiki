@@ -50,3 +50,5 @@ A Survey on Differentially Private Machine Learning (2020): https://ieeexplore.i
 
 ## Trustworthy Machine Learning (list of papers and tools):
 https://trustworthy-machine-learning.github.io/
+
+https://github.com/stratosphereips/awesome-ml-privacy-attacks
