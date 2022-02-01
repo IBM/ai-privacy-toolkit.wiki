@@ -1,5 +1,8 @@
 ## ML-guided anonymization paper:
-https://arxiv.org/abs/2007.13086
+https://link.springer.com/chapter/10.1007/978-3-030-93944-1_8 (https://arxiv.org/abs/2007.13086)
+
+## Data minimization for ML models paper:
+http://link.springer.com/article/10.1007/s43681-021-00095-8 (https://arxiv.org/abs/2008.04113)
 
 ## Privacy attacks on ML models:
 ### Membership inference attacks:
