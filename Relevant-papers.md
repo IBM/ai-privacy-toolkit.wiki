@@ -62,3 +62,5 @@ A Survey on Differentially Private Machine Learning (2020): https://ieeexplore.i
 https://trustworthy-machine-learning.github.io/
 
 https://github.com/stratosphereips/awesome-ml-privacy-attacks
+
+https://githubmemory.com/index.php/repo/HongshengHu/membership-inference-machine-learning-literature
