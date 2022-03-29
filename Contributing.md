@@ -1,7 +1,7 @@
 New contributors are welcome!
 The recommended process for a new contributor is to either open a new issue or select an existing issue and assign it to yourself (preferably a small fix/enhancement and/or one marked as 'good first issue'). Then implement the fix/feature and open a pull request.
 
-## Requirements for all new contributions:
+## Requirements for all new contributions
 1. All code must adhere to the PEP 8 coding style guidelines.
 2. All existing unit tests must pass.
 3. New unit tests must be added to check the new functionality or make sure the bug is fixed. Please try to cover as many lines of code as possible (including error flows).
